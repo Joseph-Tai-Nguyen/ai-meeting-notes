@@ -21,6 +21,14 @@ inspired by Notion AI Meeting Notes.
 
 ## Quick start
 
+Windows (no terminal needed):
+
+Double-click **`AI Meeting Notes.cmd`** in the project folder. On the first run it
+automatically sets up `.venv`, copies `.env.example` to `.env`, and downloads the
+small English Vosk model (~40 MB); on every run after that it starts the app and
+opens <http://127.0.0.1:8765> in your browser. Keep the window open while using the
+app, and close it (or press `Ctrl+C`) to stop.
+
 Windows (PowerShell):
 
 ```powershell

@@ -4,6 +4,15 @@ Today the app runs from a Python virtualenv (`scripts/setup.*`). To ship install
 
 ## Windows
 
+### Simple launcher script (available now)
+
+`AI Meeting Notes.cmd` lets non-technical users double-click to run the app without typing
+PowerShell commands. It automatically runs `scripts/setup.ps1` on first launch if `.venv`
+is missing, then launches `.venv\Scripts\meeting-notes.exe` in a Command Prompt window and
+opens the browser.
+
+### Standalone installer (future PyInstaller / MSIX)
+
 - PyInstaller one-folder build of `meeting_notes.cli:main` with `--add-data src/meeting_notes/web;meeting_notes/web`
   and `--add-data src/meeting_notes/prompts;meeting_notes/prompts`.
 - Include the `vosk` native DLLs (PyInstaller hook: `--collect-all vosk`).
